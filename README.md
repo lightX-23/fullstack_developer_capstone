@@ -1,16 +1,14 @@
 # fullstack_developer_capstone
 
-## Best Cars Dealership Application
-
-**Project repository name:** `fullstack_developer_capstone`
-
-**Project title:** Best Cars Dealership Application
-
-This repository contains the capstone project for the IBM Full Stack Software Developer program.
+**Project name: fullstack_developer_capstone**
 
 ## Project overview
 
-The Best Cars Dealership Application is a full-stack web application for browsing car dealerships, viewing dealership information, and reading customer reviews. The application demonstrates frontend development, backend API development, database integration, and deployment practices.
+`fullstack_developer_capstone` is the repository and official project name for this IBM Full Stack Software Developer Capstone submission.
+
+## Best Cars Dealership Application
+
+The Best Cars Dealership Application is the application developed as part of the `fullstack_developer_capstone` project. It is a full-stack web application for browsing car dealerships, viewing dealership information, and reading customer reviews.
 
 ## Core features
 
@@ -39,4 +37,4 @@ Setup and execution instructions will be documented alongside the application so
 
 ---
 
-**Required capstone project name:** `fullstack_developer_capstone`
+**Capstone project identifier:** `fullstack_developer_capstone`
